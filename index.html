@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sebastián Guzmán | Car Sales</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #000;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        button {
+            background: #007BFF;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            width: 100%;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+        }
+
+        .cta {
+            background: #28a745;
+            text-align: center;
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+
+        .cta a {
+            color: white;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Sebastián Guzmán</h1>
+    <p>Sales Professional | Paris Chevrolet</p>
+    <p>📞 903-706-8182</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Get Approved Today</h2>
+        <p>Fill out your info and I’ll help you find the right vehicle.</p>
+
+        <input type="text" placeholder="Full Name">
+        <input type="text" placeholder="Phone Number">
+        <input type="text" placeholder="What vehicle are you looking for?">
+
+        <button onclick="submitForm()">Submit</button>
+    </div>
+
+    <div class="card">
+        <h2>Why Work With Me?</h2>
+        <ul>
+            <li>✔ Easy approval process</li>
+            <li>✔ Work with all credit types</li>
+            <li>✔ Best trade-in values</li>
+            <li>✔ Fast and simple buying experience</li>
+        </ul>
+    </div>
+
+    <div class="cta">
+        📲 <a href="tel:9037068182">Call or Text Me Now</a>
+    </div>
+
+</div>
+
+<script>
+function submitForm() {
+    alert("Thanks! Sebastián will contact you shortly.");
+}
+</script>
+
+</body>
+</html>
